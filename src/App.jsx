@@ -1,15 +1,15 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import PhoneShell from './components/PhoneShell.jsx';
-import TopBar from './components/TopBar.jsx';
-import TabBar from './components/TabBar.jsx';
-import Toast from './components/Toast.jsx';
-import Splash from './screens/Splash.jsx';
-import SignIn from './screens/SignIn.jsx';
-import Home from './screens/Home.jsx';
-import Collection from './screens/Collection.jsx';
-import Creators from './screens/Creators.jsx';
-import Saved from './screens/Saved.jsx';
-import Profile from './screens/Profile.jsx';
+import PhoneShell from './PhoneShell.jsx';
+import TopBar from './TopBar.jsx';
+import TabBar from './TabBar.jsx';
+import Toast from './Toast.jsx';
+import Splash from './Splash.jsx';
+import SignIn from './SignIn.jsx';
+import Home from './Home.jsx';
+import Collection from './Collection.jsx';
+import Creators from './Creators.jsx';
+import Saved from './Saved.jsx';
+import Profile from './Profile.jsx';
 import { PRODUCTS, FEATURED, PROFILE } from './data.js';
 
 export default function App() {
