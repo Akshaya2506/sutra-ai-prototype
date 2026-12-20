@@ -42,13 +42,12 @@ This repo includes `.github/workflows/deploy.yml`. In the repo, go to **Settings
 src/
   App.jsx              screen flow and app state (saved items, bag, profile)
   data.js              products, occasions and the featured collection
-  components/          phone frame, top bar, tab bar, product card, icons, toast
-  screens/             Splash, SignIn, Home, Collection, Creators, Saved, Profile
-public/img/            product photos and logo
+  *.jsx                every screen and component, side by side
+public/              product photos and logo
 ```
 
 ## Notes
 
 - This is a design prototype: products, prices and the creator are the ones shown in the MVP designs; nothing is sold and no data leaves the browser.
-- Product photos are low-resolution crops from the design mockups. Swap in the originals in `public/img/` for sharper images.
+- Product photos are low-resolution crops from the design mockups. Swap in the originals in `public/` for sharper images.
 - Icons are adapted from [Lucide](https://lucide.dev) (ISC licence).
